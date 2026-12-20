@@ -1,6 +1,6 @@
 # Judith Lopez
 
-**Product Designer | AI Products · DevTools · CI/CD · Enterprise SaaS**
+**Senior Product Designer | AI Products · DevTools · Dashboards · Design Systems**
 
 > I turn complexity into interfaces that feel obvious.
 
