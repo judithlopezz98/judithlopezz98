@@ -28,7 +28,7 @@ An interactive mobile prototype for planning shifts, sleep, and recovery around 
 ### Local Prototyping Kit
 An interactive design library inspired by Jenkins, with 21 components, Material Symbols and reusable patterns in Storybook.
 
-[![Open the live prototype](https://img.shields.io/badge/Open_the_live_prototype-006CF6?style=for-the-badge&logo=storybook&logoColor=white)](https://judithlopezz98.github.io/local-prototyping-kit/?path=/story/design-library--home)
+[![Open the live prototype](https://img.shields.io/badge/Open_the_live_prototype-FF4785?style=for-the-badge&logo=storybook&logoColor=white)](https://judithlopezz98.github.io/local-prototyping-kit/?path=/story/design-library--home)
 
 - [View the source code](https://github.com/judithlopezz98/local-prototyping-kit)
 
