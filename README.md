@@ -147,6 +147,7 @@ An interactive design library inspired by Jenkins, with Material Symbols and reu
 | 🌙 **Circadia** | Shifts, sleep and recovery for nurses | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/circadia-prototype/) [Code](https://github.com/judithlopezz98/circadia-prototype) |
 | 📺 **CLEAR** | Accessible Smart TV, voice search and audio description | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/clear-smart-tv-prototype/) [Code](https://github.com/judithlopezz98/clear-smart-tv-prototype) |
 | ☀️ **Solis** | EV ownership, charging and vehicle controls | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/solis-ev-owner-app/) [Code](https://github.com/judithlopezz98/solis-ev-owner-app) |
+| 🎵 **TikTok** | Usability redesign: clearer navigation, creation flows and content discovery | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/tiktok-usability-redesign/) [Code](https://github.com/judithlopezz98/tiktok-usability-redesign) |
 
 ## 🌐 Websites
 
@@ -170,3 +171,28 @@ An interactive design library inspired by Jenkins, with Material Symbols and reu
 - Built a design system at Lang.ai that improved team delivery speed by **25%**.
 - Designed a scalable Jenkins integration experience at CloudBees for enterprise teams managing **100+ controllers**.
 - Explored AI powered dashboards that turn CI/CD and engineering data into actionable insight.
+
+---
+
+## 💼 Experience
+
+| Years | Role | Where |
+| --- | --- | --- |
+| 2024 to 2026 | Product Design Engineer / Product Designer | **CloudBees** |
+| 2022 to 2024 | Lead Product Designer | **Lang.ai** |
+| 2021 to 2022 | Digital Designer | **PUE** |
+| 2020 to 2021 | Web Designer | **Sinergia Social** |
+
+6 years designing, 4 of them in product. From leading product design and building design systems to shipping enterprise platforms and crafting websites for education and social impact.
+
+## 🌍 Languages
+
+<p>
+  <img src="https://flagcdn.com/w40/es.png" alt="Spain flag" height="16" /> <strong>Español</strong> · Native
+  &nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Catalonia.svg/120px-Flag_of_Catalonia.svg.png" alt="Catalonia flag" height="16" /> <strong>Català</strong> · Native
+  &nbsp;&nbsp;
+  <img src="https://flagcdn.com/w40/gb.png" alt="United Kingdom flag" height="16" /> <strong>English</strong> · Full professional
+  &nbsp;&nbsp;
+  <img src="https://flagcdn.com/w40/de.png" alt="Germany flag" height="16" /> <strong>Deutsch</strong> · Elementary
+</p>
