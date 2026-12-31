@@ -26,6 +26,19 @@ I design end to end product experiences for people working in dense, technical w
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://judithlopezz98.github.io/game-app-redesign/"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fjudithlopezz98.github.io%2Fgame-app-redesign%2F?w=600" alt="GAME cover" width="100%" /></a>
+
+### 🎮 GAME
+
+![Personal concept](https://img.shields.io/badge/Personal_concept-6D28D9?style=flat-square) ![Mobile](https://img.shields.io/badge/Mobile-0F766E?style=flat-square)
+
+A game store app redesign with a browsable catalogue, cart, loyalty points, and light and dark themes.
+
+<a href="https://judithlopezz98.github.io/game-app-redesign/"><img src="https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=for-the-badge" alt="Live prototype" /></a> <a href="https://github.com/judithlopezz98/game-app-redesign"><img src="https://img.shields.io/badge/Code-111827?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://judithlopezz98.github.io/circadia-prototype/"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fjudithlopezz98.github.io%2Fcircadia-prototype%2F?w=600" alt="Circadia cover" width="100%" /></a>
 
 ### 🌙 Circadia
@@ -35,19 +48,6 @@ I design end to end product experiences for people working in dense, technical w
 A shift companion for nurses: planning shifts, sleep and recovery around rotating schedules.
 
 <a href="https://judithlopezz98.github.io/circadia-prototype/"><img src="https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=for-the-badge" alt="Live prototype" /></a> <a href="https://github.com/judithlopezz98/circadia-prototype"><img src="https://img.shields.io/badge/Code-111827?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://judithlopezz98.github.io/solis-ev-owner-app/"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fjudithlopezz98.github.io%2Fsolis-ev-owner-app%2F?w=600" alt="Solis cover" width="100%" /></a>
-
-### ☀️ Solis
-
-![Personal concept](https://img.shields.io/badge/Personal_concept-6D28D9?style=flat-square) ![Mobile](https://img.shields.io/badge/Mobile-0F766E?style=flat-square)
-
-A premium EV owner app concept: vehicle status, charging, trips and controls in one calm iPhone flow.
-
-<a href="https://judithlopezz98.github.io/solis-ev-owner-app/"><img src="https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=for-the-badge" alt="Live prototype" /></a> <a href="https://github.com/judithlopezz98/solis-ev-owner-app"><img src="https://img.shields.io/badge/Code-111827?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
 
 </td>
 </tr>
@@ -67,43 +67,15 @@ An accessible Smart TV experience with voice search, audio description and acces
 </td>
 <td width="50%" valign="top">
 
-<a href="https://judithlopezz98.github.io/game-app-redesign/"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fjudithlopezz98.github.io%2Fgame-app-redesign%2F?w=600" alt="GAME cover" width="100%" /></a>
+<a href="https://judithlopezz98.github.io/solis-ev-owner-app/"><img src="https://judithlopezz98.github.io/solis-ev-owner-app/assets/car-hero.jpg" alt="Solis My Car" width="100%" /></a>
 
-### 🎮 GAME
+### ☀️ Solis
 
 ![Personal concept](https://img.shields.io/badge/Personal_concept-6D28D9?style=flat-square) ![Mobile](https://img.shields.io/badge/Mobile-0F766E?style=flat-square)
 
-A game store app redesign with a browsable catalogue, cart, loyalty points, and light and dark themes.
+A premium EV owner app concept: vehicle status, charging, trips and controls in one calm iPhone flow.
 
-<a href="https://judithlopezz98.github.io/game-app-redesign/"><img src="https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=for-the-badge" alt="Live prototype" /></a> <a href="https://github.com/judithlopezz98/game-app-redesign"><img src="https://img.shields.io/badge/Code-111827?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://judithlopezz98.github.io/local-prototyping-kit/?path=/story/design-library--home"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fjudithlopezz98.github.io%2Flocal-prototyping-kit%2F?w=600" alt="Jenkins Local Prototyping Kit cover" width="100%" /></a>
-
-### 🧩 Jenkins Local Prototyping Kit
-
-![Design system](https://img.shields.io/badge/Design_system-DB2777?style=flat-square) ![Components](https://img.shields.io/badge/21_components-111827?style=flat-square)
-
-An interactive design library inspired by Jenkins, with Material Symbols and reusable components.
-
-<a href="https://judithlopezz98.github.io/local-prototyping-kit/?path=/story/design-library--home"><img src="https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=for-the-badge" alt="Live prototype" /></a> <a href="https://github.com/judithlopezz98/local-prototyping-kit"><img src="https://img.shields.io/badge/Code-111827?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://judithlopezz98.github.io/pue-landing-pages/"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fjudithlopezz98.github.io%2Fpue-landing-pages%2F?w=600" alt="PUE cover" width="100%" /></a>
-
-### 🎓 PUE
-
-![Personal concept](https://img.shields.io/badge/Personal_concept-6D28D9?style=flat-square) ![Website](https://img.shields.io/badge/Website-2563EB?style=flat-square)
-
-A redesign of three technology training landing pages, in desktop and mobile versions.
-
-<a href="https://judithlopezz98.github.io/pue-landing-pages/"><img src="https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=for-the-badge" alt="Live prototype" /></a> <a href="https://github.com/judithlopezz98/pue-landing-pages"><img src="https://img.shields.io/badge/Code-111827?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+<a href="https://judithlopezz98.github.io/solis-ev-owner-app/"><img src="https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=for-the-badge" alt="Live prototype" /></a> <a href="https://github.com/judithlopezz98/solis-ev-owner-app"><img src="https://img.shields.io/badge/Code-111827?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
 
 </td>
 </tr>
@@ -135,6 +107,34 @@ A website redesign concept for a third sector social organisation: clearer stori
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://judithlopezz98.github.io/pue-landing-pages/"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fjudithlopezz98.github.io%2Fpue-landing-pages%2F?w=600" alt="PUE cover" width="100%" /></a>
+
+### 🎓 PUE
+
+![Personal concept](https://img.shields.io/badge/Personal_concept-6D28D9?style=flat-square) ![Website](https://img.shields.io/badge/Website-2563EB?style=flat-square)
+
+A redesign of three technology training landing pages, in desktop and mobile versions.
+
+<a href="https://judithlopezz98.github.io/pue-landing-pages/"><img src="https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=for-the-badge" alt="Live prototype" /></a> <a href="https://github.com/judithlopezz98/pue-landing-pages"><img src="https://img.shields.io/badge/Code-111827?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://judithlopezz98.github.io/local-prototyping-kit/?path=/story/design-library--home"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fjudithlopezz98.github.io%2Flocal-prototyping-kit%2F?w=600" alt="Jenkins Local Prototyping Kit cover" width="100%" /></a>
+
+### 🧩 Jenkins Local Prototyping Kit
+
+![Design system](https://img.shields.io/badge/Design_system-DB2777?style=flat-square) ![Components](https://img.shields.io/badge/21_components-111827?style=flat-square)
+
+An interactive design library inspired by Jenkins, with Material Symbols and reusable components.
+
+<a href="https://judithlopezz98.github.io/local-prototyping-kit/?path=/story/design-library--home"><img src="https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=for-the-badge" alt="Live prototype" /></a> <a href="https://github.com/judithlopezz98/local-prototyping-kit"><img src="https://img.shields.io/badge/Code-111827?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+
+</td>
+</tr>
 </table>
 
 ---
@@ -143,18 +143,18 @@ A website redesign concept for a third sector social organisation: clearer stori
 
 | Project | What it explores | Try it |
 | --- | --- | --- |
-| 🌙 **Circadia** | Shifts, sleep and recovery for nurses | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/circadia-prototype/) [Code](https://github.com/judithlopezz98/circadia-prototype) |
-| ☀️ **Solis** | EV ownership, charging and vehicle controls | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/solis-ev-owner-app/) [Code](https://github.com/judithlopezz98/solis-ev-owner-app) |
-| 📺 **CLEAR** | Accessible Smart TV, voice search and audio description | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/clear-smart-tv-prototype/) [Code](https://github.com/judithlopezz98/clear-smart-tv-prototype) |
 | 🎮 **GAME** | Game store catalogue, cart and loyalty points | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/game-app-redesign/) [Code](https://github.com/judithlopezz98/game-app-redesign) |
+| 🌙 **Circadia** | Shifts, sleep and recovery for nurses | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/circadia-prototype/) [Code](https://github.com/judithlopezz98/circadia-prototype) |
+| 📺 **CLEAR** | Accessible Smart TV, voice search and audio description | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/clear-smart-tv-prototype/) [Code](https://github.com/judithlopezz98/clear-smart-tv-prototype) |
+| ☀️ **Solis** | EV ownership, charging and vehicle controls | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/solis-ev-owner-app/) [Code](https://github.com/judithlopezz98/solis-ev-owner-app) |
 
 ## 🌐 Websites
 
 | Project | What it explores | Try it |
 | --- | --- | --- |
-| 🎓 **PUE** | Technology training landing pages, desktop and mobile | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/pue-landing-pages/) [Code](https://github.com/judithlopezz98/pue-landing-pages) |
 | 🏡 **Simple** | Editorial real estate web for the Maresme and Barcelona | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/simple-real-estate-prototype/) [Code](https://github.com/judithlopezz98/simple-real-estate-prototype) |
 | 🤝 **Sinergia** | Third sector website with clearer stories and services | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/sinergia-social-prototype/) [Code](https://github.com/judithlopezz98/sinergia-social-prototype) |
+| 🎓 **PUE** | Technology training landing pages, desktop and mobile | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/pue-landing-pages/) [Code](https://github.com/judithlopezz98/pue-landing-pages) |
 
 ## 🧩 Design systems
 
