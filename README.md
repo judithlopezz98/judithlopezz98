@@ -7,10 +7,10 @@
 <p align="center"><strong>Senior Product Designer</strong></p>
 
 <p align="center">
-  <a href="https://judithlopezportfolio.framer.website/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=framer&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/judithlopez12/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@judithlopezrubio"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://www.figma.com/@judithlopez"><img src="https://img.shields.io/badge/Figma-1E1E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" /></a>
+  <a href="https://judithlopezportfolio.framer.website/"><img src="https://img.shields.io/badge/Portfolio-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/judithlopez12/"><img src="https://img.shields.io/badge/in-LinkedIn-0A66C2?style=for-the-badge&labelColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@judithlopezrubio"><img src="https://img.shields.io/badge/Medium-1A8917?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://www.figma.com/@judithlopez"><img src="https://img.shields.io/badge/Figma-A259FF?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" /></a>
   <a href="mailto:judith.lopezz98@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
