@@ -147,7 +147,7 @@ An interactive design library inspired by Jenkins, with Material Symbols and reu
 | 🌙 **Circadia** | Shifts, sleep and recovery for nurses | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/circadia-prototype/) [Code](https://github.com/judithlopezz98/circadia-prototype) |
 | 📺 **CLEAR** | Accessible Smart TV, voice search and audio description | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/clear-smart-tv-prototype/) [Code](https://github.com/judithlopezz98/clear-smart-tv-prototype) |
 | ☀️ **Solis** | EV ownership, charging and vehicle controls | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/solis-ev-owner-app/) [Code](https://github.com/judithlopezz98/solis-ev-owner-app) |
-| 🎵 **TikTok** | Usability redesign: clearer navigation, creation flows and content discovery | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/tiktok-usability-redesign/) [Code](https://github.com/judithlopezz98/tiktok-usability-redesign) |
+| 🎵 **TikTok** | Usability redesign: clearer navigation and TikTok Shop | [![Live prototype](https://img.shields.io/badge/%E2%96%B6_Live_prototype-16A34A?style=flat-square)](https://judithlopezz98.github.io/tiktok-usability-redesign/) [Code](https://github.com/judithlopezz98/tiktok-usability-redesign) |
 
 ## 🌐 Websites
 
