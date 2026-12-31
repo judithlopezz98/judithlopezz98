@@ -19,12 +19,6 @@ AI product design · Developer experience · DevTools · CI/CD · Enterprise Saa
 
 ## Featured work
 
-### Circadia
-An interactive mobile prototype for planning shifts, sleep, and recovery around rotating work schedules.
-
-[![Open the live prototype](https://img.shields.io/badge/Open_the_live_prototype-173C36?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iNiIgeT0iMiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIwIiByeD0iMyIvPjxwYXRoIGQ9Ik0xMCAxOGg0Ii8%2BPC9nPjwvc3ZnPg%3D%3D)](https://judithlopezz98.github.io/circadia-prototype/)
-- [View the source code](https://github.com/judithlopezz98/circadia-prototype)
-
 ### GAME App Redesign
 An interactive mobile prototype for a video game store with a browsable catalogue, cart, loyalty points, and light and dark themes.
 
@@ -36,6 +30,12 @@ An accessible Smart TV prototype with voice search, audio description, and acces
 
 [![Open the live prototype](https://img.shields.io/badge/Open_the_live_prototype-0E5A52?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMiIgeT0iNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE0IiByeD0iMiIvPjxwYXRoIGQ9Ik04IDIxaDgiLz48L2c%2BPC9zdmc%2B)](https://judithlopezz98.github.io/clear-smart-tv-prototype/)
 - [View the source code](https://github.com/judithlopezz98/clear-smart-tv-prototype)
+
+### Circadia
+An interactive mobile prototype for planning shifts, sleep, and recovery around rotating work schedules.
+
+[![Open the live prototype](https://img.shields.io/badge/Open_the_live_prototype-173C36?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iNiIgeT0iMiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIwIiByeD0iMyIvPjxwYXRoIGQ9Ik0xMCAxOGg0Ii8%2BPC9nPjwvc3ZnPg%3D%3D)](https://judithlopezz98.github.io/circadia-prototype/)
+- [View the source code](https://github.com/judithlopezz98/circadia-prototype)
 
 ### PUE Landing Pages
 A redesign of three technology training landing pages with newsletters, in desktop and mobile versions.
