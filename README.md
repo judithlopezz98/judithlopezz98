@@ -4,19 +4,19 @@
 
 <h1 align="center">Judith Lopez</h1>
 
-<p align="center"><strong>Senior Product Designer</strong></p>
+<p align="center"><strong>Senior Product Designer · Barcelona, Spain</strong></p>
 
 <p align="center">
   <a href="https://judithlopezportfolio.framer.website/"><img src="https://img.shields.io/badge/Portfolio-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/judithlopez12/"><img src="https://img.shields.io/badge/in-LinkedIn-0A66C2?style=for-the-badge&labelColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/judithlopez12/"><img src="https://img.shields.io/badge/in_LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://medium.com/@judithlopezrubio"><img src="https://img.shields.io/badge/Medium-1A8917?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
   <a href="https://www.figma.com/@judithlopez"><img src="https://img.shields.io/badge/Figma-A259FF?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" /></a>
-  <a href="mailto:judith.lopezz98@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=judith.lopezz98@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 > **I turn complexity into interfaces that feel obvious.**
 
-I design end to end product experiences for people working in dense, technical workflows: engineers, platform teams, support operations, and product teams. My practice spans product discovery, research, information architecture, interaction design, prototyping, validation, and close collaboration through implementation.
+I design digital products and experiences across consumer, health, mobility, media, education, social impact and professional tools. I enjoy taking ideas from early exploration to polished, usable interfaces: research, information architecture, interaction design, visual design, prototyping and validation, always in close collaboration with the people who build and use them.
 
 ## ✨ Featured work
 
@@ -67,7 +67,7 @@ An accessible Smart TV experience with voice search, audio description and acces
 </td>
 <td width="50%" valign="top">
 
-<a href="https://judithlopezz98.github.io/solis-ev-owner-app/"><img src="https://judithlopezz98.github.io/solis-ev-owner-app/assets/car-hero.jpg" alt="Solis My Car" width="100%" /></a>
+<a href="https://judithlopezz98.github.io/solis-ev-owner-app/"><img src="./Screenshot_2026-12-31_153214.png" alt="Solis My Car" width="100%" /></a>
 
 ### ☀️ Solis
 
