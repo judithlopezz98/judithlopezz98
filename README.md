@@ -12,7 +12,7 @@
   <a href="https://medium.com/@judithlopezrubio"><img src="https://img.shields.io/badge/Medium-1A8917?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
   <a href="https://www.figma.com/@judithlopez"><img src="https://img.shields.io/badge/Figma-A259FF?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" /></a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=judith.juo12@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://linktr.ee/judithlopezrubio"><img src="https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree" /></a>
+    <a href="https://linktr.ee/judithlopezrubio"><img src="https://img.shields.io/badge/Linktree-147A3E?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree" /></a>
 </p>
 
 > **I turn complexity into interfaces that feel obvious.**
